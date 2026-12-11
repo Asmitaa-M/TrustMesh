@@ -1,0 +1,50 @@
+== chain ==
+contracts deployed
+== api ==
+== web ==
+page /              200
+page /dashboard     200
+page /agents        200
+page /agents/x      200
+page /credentials   200
+page /verify        200
+page /permissions   200
+page /interact      200
+page /risk          200
+page /approvals     200
+page /revocation    200
+page /audit         200
+page /settings      200
+page /lab           200
+page /identity      200
+== end-to-end ==
+PASS  demo wallets are served
+PASS  ethers-signed message verifies on the Python backend
+PASS  second wallet signs in
+PASS  signature over the wrong message is rejected
+PASS  demo agents bootstrapped
+PASS  booking agent is VERIFIED and anchored on-chain  — 0xf19ea73918bc2cdb
+PASS  on-chain owner matches the wallet
+PASS  permission granted and anchored on-chain
+PASS  task parsed ₹5,000 budget in Bhubaneswar
+PASS  search -> compare -> booking request ran
+PASS  selected hotel is within budget  — Lotus Stay (demo) ₹1900
+PASS  booking is held for human approval (not executed)
+PASS  approval request visible to the owner
+PASS  another wallet cannot read the owner's approval
+PASS  decision without explicit confirmation is refused
+PASS  approval executes a SIMULATED booking  — SIM-BB1AB9F1
+PASS  booking event is anchored on-chain  — 0x73fb8818399b358b
+PASS  on-chain proof verifies the audit hash
+PASS  audit hash chain is intact
+PASS  scenario 1: Authorized request  — AUTHORIZED
+PASS  scenario 2: Budget violation  — REJECTED BY POLICY ENGINE
+PASS  scenario 3: Forged credential  — INVALID SIGNATURE. ACCESS BLOCKED.
+PASS  scenario 4: Revoked permission  — REVOKED. ACCESS BLOCKED.
+PASS  scenario 5: Expired credential  — EXPIRED. ACCESS BLOCKED.
+PASS  scenario 6: Unauthorized owner  — UNAUTHORIZED OPERATION
+PASS  scenario 7: Human rejection  — NO BOOKING EXECUTED
+PASS  scenario 8: Suspicious activity  — HIGH-RISK ALERT AND SECURITY LOG
+PASS  all 8 scenarios passed
+
+28 passed, 0 failed

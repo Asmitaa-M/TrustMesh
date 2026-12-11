@@ -1,0 +1,15 @@
+
+> trustmesh-frontend@1.0.0 test
+> vitest run
+
+
+ RUN  v2.1.8 /home/claude/trustmesh/frontend
+
+ ✓ tests/ui.test.tsx (14 tests) 2103ms
+   ✓ Permission form validation > blocks submission and explains each problem; sends nothing 1094ms
+
+ Test Files  1 passed (1)
+      Tests  14 passed (14)
+   Start at  09:26:42
+   Duration  3.84s (transform 295ms, setup 190ms, collect 582ms, tests 2.10s, environment 375ms, prepare 288ms)
+

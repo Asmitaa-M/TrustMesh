@@ -1,0 +1,18 @@
+@import "@fontsource-variable/plus-jakarta-sans";
+@import "@fontsource-variable/jetbrains-mono";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body { background: #060A18; }
+body {
+  background-image:
+    radial-gradient(1000px 520px at 85% -10%, rgba(139, 92, 246, 0.16), transparent 60%),
+    radial-gradient(900px 480px at -5% 8%, rgba(34, 211, 238, 0.09), transparent 60%);
+  background-attachment: fixed;
+  @apply font-sans text-ink antialiased;
+}
+:focus-visible { outline: 2px solid #22D3EE; outline-offset: 2px; }
+::selection { background: rgba(76, 125, 255, 0.4); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

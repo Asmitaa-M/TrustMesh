@@ -1,0 +1,30 @@
+
+
+  TrustMesh contracts
+    AgentRegistry
+      ✔ registers an agent and returns details
+      ✔ rejects duplicate registration
+      ✔ rejects invalid input
+      ✔ only the owner can update or deactivate
+      ✔ reverts for unknown agent
+    PermissionManager
+      ✔ grants and checks a permission within limits
+      ✔ rejects spend above the limit (budget violation)
+      ✔ rejects actions not granted
+      ✔ rejects multi-bit / zero action
+      ✔ expires after expiresAt
+      ✔ revocation blocks immediately; double revoke reverts
+      ✔ UNAUTHORIZED: non-owner cannot grant, update or revoke (52ms)
+      ✔ owner can update limits; cannot update after revoke
+      ✔ blocks permission when agent is deactivated
+      ✔ validates grant input
+      ✔ unknown permission
+    AuditRegistry
+      ✔ only RECORDER_ROLE can record
+      ✔ records and verifies an event hash; rejects duplicates
+      ✔ validates input
+      ✔ admin can grant recorder role to another account
+
+
+  20 passing (1s)
+

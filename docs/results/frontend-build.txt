@@ -1,0 +1,44 @@
+
+> trustmesh-frontend@1.0.0 build
+> next build
+
+  ▲ Next.js 14.2.21
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/17) ...
+   Generating static pages (4/17) 
+   Generating static pages (8/17) 
+   Generating static pages (12/17) 
+ ✓ Generating static pages (17/17)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /                                    2.37 kB         136 kB
+├ ○ /_not-found                          877 B          88.3 kB
+├ ○ /agents                              4.59 kB         235 kB
+├ ƒ /agents/[id]                         5.29 kB         236 kB
+├ ○ /approvals                           5.54 kB         265 kB
+├ ○ /audit                               5.73 kB         229 kB
+├ ○ /credentials                         4.39 kB         228 kB
+├ ○ /dashboard                           5.25 kB         335 kB
+├ ○ /identity                            3.45 kB         227 kB
+├ ○ /interact                            6.61 kB         273 kB
+├ ○ /lab                                 4.71 kB         264 kB
+├ ○ /permissions                         5.56 kB         229 kB
+├ ○ /revocation                          3.78 kB         227 kB
+├ ○ /risk                                9.94 kB         333 kB
+├ ○ /settings                            3.83 kB         228 kB
+└ ○ /verify                              4.14 kB         228 kB
++ First Load JS shared by all            87.4 kB
+  ├ chunks/117-197a9d88b8d8521e.js       31.8 kB
+  ├ chunks/fd9d1056-42496f86324259f3.js  53.6 kB
+  └ other shared chunks (total)          2 kB
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
